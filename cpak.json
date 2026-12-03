@@ -4,7 +4,7 @@
   "name": "PCSX2",
   "description": "Play PlayStation 2 games on Linux.",
   "version": "2.8.2",
-  "image": "ghcr.io/containerpak/pcsx2@sha256:63f145ff30d2ccf09ad63f59725e32d2c79e2a4c98d9da3676f13cf52a87eca0",
+  "image": "ghcr.io/containerpak/pcsx2@sha256:627f5f695b8e2916628cff31a839b4c5881273ed1a3355b78ca8a664f7783062",
   "binaries": [
     "/usr/bin/pcsx2"
   ],
